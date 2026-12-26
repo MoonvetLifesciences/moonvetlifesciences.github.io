@@ -120,38 +120,44 @@ const MOONVET_PRODUCTS = [
   },
   {
     "id": "vitdhara-gold-liq-2",
-    "file": "Vitdhara Gold Liq 2 .png",
+    "file": "Vitdhara Gold Liq 2.png",
     "name": "VITDHARA GOLD PLUS LIQUID",
     "category": "Calcium & Milk Enhancers",
     "dosageForm": "Liquid Feed Supplement",
-    "tagline": "Fortified Calcium, Phosphorus, Bioactive Chromium & Herbal Milk Stimulator",
-    "composition": "Each 100 ml contains: Calcium 4000 mg, Phosphorus 2000 mg, Vitamin D3 20,000 IU, Vitamin B12 120 mcg, Bio-active Chromium, Biotin, Shatavari, Leptadenia reticulata & energy boosters.",
-    "indications": "Peak lactation calcium drain, reproductive anestrus due to mineral deficit, lethargy, poor udder letdown.",
+    "tagline": "Chelated Calcium, Phosphorus, Vitamin D3 & Herbal Extracts (Mango Flavour)",
+    "composition": "Each 100 ml contains: Calcium 3500 mg, Phosphorus 1750 mg, Vitamin D3 16,000 IU, Vitamin B1 200 mcg, Asparagus racemosus (Shatavari) 1000 mg, Leptadenia reticulata (Jivanti) 1000 mg, Piper longum 400 mg (Mango Flavour).",
+    "indications": "Peak lactation calcium drain, milk fever prevention, weak bones & teeth, reproductive anestrus, post-calving recovery, and growth support in young animals.",
     "benefits": [
-      "High concentration formula delivering immediate ionic calcium",
-      "Chromium activates insulin pathways, increasing energy utilization",
-      "Supports udder tissue regeneration and milk synthesis",
-      "Improves conception rates when fed regularly post-parturition"
+      "Optimal Calcium & Phosphorus ratio for strong bones, teeth and milk fever prevention",
+      "Enriched with Vitamin D3 & B1 for superior calcium absorption and energy utilization",
+      "Herbal Shatavari & Jivanti support uterine health, milk let-down and reproduction",
+      "Piper longum improves digestion and nutrient absorption"
     ],
     "dosage": "High yielding dairy cattle: 100 ml daily | Growing heifer: 40 ml daily | Sheep/Goat: 15-20 ml daily.",
-    "presentation": "1 Ltr, 2 Ltr, 5 Ltr, 10 Ltr, 20 Ltr Containers",
+    "presentation": "20 Ltr Bucket & Can (also 1 Ltr, 2 Ltr, 5 Ltr, 10 Ltr)",
     "animals": [
       "cattle",
       "buffalo",
       "sheep"
     ],
     "posters": {
-      "en": "Vitdhara Gold Liq 2 .png",
+      "en": "Vitdhara Gold Liq 2.png",
       "ta": "Vitdhara Gold Liq 2 Tam.png",
       "mr": "Vitdhara Gold Liq 2 M.png",
-      "hi": "Vitdhara Gold liq 2 H.png",
-      "gu": "Vitdhara Gold liq 2 G.png",
-      "te": "Vitdhara Gold Liq 2 Tel.png"
+      "hi": "Vitdhara Gold Liq 2 H.png",
+      "gu": "Vitdhara Gold Liq 2 G.png",
+      "te": "Vitdhara Gold LIq 2 Tel.png"
     },
     "categories": [
       "Calcium & Milk Enhancers",
       "Reproduction & Udder Health",
       "Vitamins & Feed Supplements"
+    ],
+    "packImages": [
+      {
+        "src": "assets/images/products/vitdhara-gold-liquid-20l.jpg",
+        "label": "20 Ltr Can"
+      }
     ]
   },
   {
@@ -245,18 +251,24 @@ const MOONVET_PRODUCTS = [
       "Supplied with endotoxin-free sterile water for reconstitution"
     ],
     "dosage": "5 to 10 mg/kg body weight by slow Intravenous (I.V.) or Deep Intramuscular (I.M.) route every 24 hours for 3-5 days.",
-    "presentation": "3 g Vial, 4.5 g Vial with Sterile Water for Injection",
+    "presentation": "3 g Vial, 4.5 g Vial with 28 ml Sterile Water for Injection",
     "animals": [],
     "posters": {
       "en": "Injotrax S.png",
       "ta": "Injotrax S Tam.png",
       "mr": "Injotrax S M.png",
       "gu": "Injotrax S G.png",
-      "hi": "Injotrax-S H.png",
-      "te": "Injotrax S Tel .png"
+      "hi": "Injotrax S H.png",
+      "te": "Injotrax S Tel.png"
     },
     "categories": [
       "Antibiotics & Anti-Infectives"
+    ],
+    "packImages": [
+      {
+        "src": "assets/images/products/injotrax-s-4.5g.jpg",
+        "label": "4.5 g Pack"
+      }
     ]
   },
   {
@@ -400,14 +412,14 @@ const MOONVET_PRODUCTS = [
     "name": "MELOXIMOON-PLUS INJECTION",
     "category": "Pain, Fever & Inflammation",
     "dosageForm": "Injectable Solution (I.M.)",
-    "tagline": "Meloxicam & Paracetamol Injection (Vet.) - Advanced Pain, Fever & Inflammation Relief",
-    "composition": "Each ml contains: Meloxicam I.P. & Paracetamol I.P. in sterile injectable aqueous vehicle (as labeled on 100 ml pack). For I.M. Use Only.",
-    "indications": "High fever, severe musculoskeletal pain, arthritis, inflammatory swelling, mastitis discomfort, respiratory infection fever, colic, and post-operative pain management.",
+    "tagline": "Meloxicam 8 mg & Paracetamol 150 mg Injection (Vet.) - Advanced Pain, Fever & Inflammation Relief",
+    "composition": "Each ml contains: Meloxicam I.P. 8 mg, Paracetamol I.P. 150 mg, Excipients q.s. For I.M. Use Only. (GMP quality label).",
+    "indications": "High fever, severe musculoskeletal pain, arthritis, inflammatory swelling, mastitis discomfort, respiratory infection fever, colic, and post-operative pain management. Withdrawal period — Meat: 3 days | Milk: 24 hours.",
     "benefits": [
-      "Dual-action analgesic and antipyretic formula (Meloxicam + Paracetamol)",
+      "Higher-strength dual-action formula: Meloxicam I.P. 8 mg + Paracetamol I.P. 150 mg per ml",
       "Fast relief from high fever, acute pain, and inflammatory swelling",
       "Suitable for cattle, buffalo, horses, goats, sheep, pigs, camels, dogs, and poultry",
-      "Helps restore normal movement, appetite, and comfort in affected animals"
+      "Withdrawal period clearly specified — Meat: 3 days | Milk: 24 hours"
     ],
     "dosage": "For I.M. Use Only. Administer strictly as directed by the Registered Veterinary Practitioner based on species and body weight.",
     "presentation": "100 ml Amber Glass Vial",
@@ -419,7 +431,12 @@ const MOONVET_PRODUCTS = [
       "dogs"
     ],
     "posters": {
-      "en": "assets/images/products/meloximoon-plus-100ml.jpg"
+      "en": "assets/images/products/meloximoon-plus-100ml.jpg",
+      "hi": "Meloximoon H.png",
+      "te": "Meloximoon Tel.png",
+      "mr": "Meloximoon M.png",
+      "ta": "Meloximoon Tam.png",
+      "gu": "Meloximoon G.png"
     },
     "categories": [
       "Pain, Fever & Inflammation"
@@ -658,13 +675,13 @@ const MOONVET_PRODUCTS = [
   },
   {
     "id": "moonvet-ut",
-    "file": "Moonvet UT .png",
+    "file": "Moonvet UT.png",
     "name": "MOONVET-UT LIQUID",
     "category": "Digestive & Liver Health",
     "dosageForm": "Herbal Uterine Tonic",
     "tagline": "Complete Ayurvedic Uterine Cleanser & Restorative Tonic",
     "composition": "Each 100 ml contains extracts of: Gloriosa superba (Langali), Aloe vera (Ghritkumari), Peganum harmala, Adhatoda vasica, Aristolochia indica, Dashmool, Piper longum, Gossypium herbaceum in fortified molasses base.",
-    "indications": "Retention of Placenta (ROP), lochial discharge foul odor, post-partum uterine inertia, metritis, endometritis, delayed uterine involution, repeat breeding due to uterine discharge.",
+    "indications": "Retention of Placenta (ROP), silent heat, repeat breeding, uterine infections with infertility, delayed involution of uterus, lochial discharge foul odor, and post-partum uterine inertia.",
     "benefits": [
       "Promotes rhythmic myometrial contractions for natural expulsion of retained fetal membranes",
       "Cleanses uterine cavity and eliminates lochial purulent discharges",
@@ -673,13 +690,13 @@ const MOONVET_PRODUCTS = [
       "Non-hormonal, non-toxic and 100% natural herbal formula"
     ],
     "dosage": "Cows & Buffaloes: In ROP: 200 ml immediately, followed by 100 ml twice daily for 3 days. Post-calving tonic: 100 ml once daily for 5-7 days.",
-    "presentation": "500 ml, 1000 ml Bottles",
+    "presentation": "500 ml, 1 Ltr Bottles",
     "animals": [
       "cattle",
       "buffalo"
     ],
     "posters": {
-      "en": "Moonvet UT .png",
+      "en": "Moonvet UT.png",
       "gu": "Moonvet UT G.png",
       "ta": "Moonvet UT Tam.png",
       "te": "Moonvet UT Tel.png",
@@ -693,7 +710,7 @@ const MOONVET_PRODUCTS = [
     "packImages": [
       {
         "src": "assets/images/products/moonvet-ut-1l.jpg",
-        "label": "1 Ltr Bottle"
+        "label": "500 ml & 1 Ltr"
       }
     ]
   },
@@ -909,7 +926,7 @@ const MOONVET_PRODUCTS = [
   },
   {
     "id": "livcobex",
-    "file": "assets/images/products/livcobex-100ml.jpg",
+    "file": "Livcobex.png",
     "name": "LIVCOBEX INJECTION",
     "category": "Vitamins & Feed Supplements",
     "dosageForm": "Injectable Solution (I.M.)",
@@ -917,12 +934,12 @@ const MOONVET_PRODUCTS = [
     "composition": "Vitamin B-Complex with Liver Extract Injection I.P. (Vet.) in sterile aqueous injectable base. For I.M. Use Only.",
     "indications": "Vitamin B-complex deficiency, anaemia, general debility, anorexia, liver dysfunction, neuromuscular weakness, fatigue, and convalescence after illness or deworming.",
     "benefits": [
-      "Combines essential B-complex vitamins with liver extract for rapid metabolic recovery",
-      "Supports red blood cell synthesis, appetite stimulation, and liver health",
-      "Restores vitality and productivity in cattle, buffalo, horses, sheep, goats, and dogs",
-      "Ideal supportive therapy alongside antibiotics and antiparasitic treatment"
+      "Supports liver health, function, and detoxification",
+      "Boosts energy, vitality, strength, and stamina",
+      "Strengthens immune response and improves appetite",
+      "Helps prevent anemia and supports healthy blood formation"
     ],
-    "dosage": "For I.M. Use Only. Administer as directed by the Registered Veterinary Practitioner based on species and body weight.",
+    "dosage": "For I.M. Route Only. Large Animals (Cow, Buffalo, Camel): 5-10 ml | Small Animals (Goat, Sheep): 2-5 ml, or as directed by a Veterinarian.",
     "presentation": "100 ml Amber Glass Vial",
     "animals": [
       "cattle",
@@ -931,7 +948,12 @@ const MOONVET_PRODUCTS = [
       "dogs"
     ],
     "posters": {
-      "en": "assets/images/products/livcobex-100ml.jpg"
+      "en": "Livcobex.png",
+      "gu": "Livcobex G.png",
+      "hi": "Livcobex H.png",
+      "mr": "Livcobex M.png",
+      "ta": "Livcobex Tam.png",
+      "te": "Livcobex Tel.png"
     },
     "categories": [
       "Vitamins & Feed Supplements",
@@ -983,8 +1005,8 @@ const MOONVET_PRODUCTS = [
     "file": "Vitnatural.png",
     "name": "VITNATURAL INJECTION",
     "category": "Pet Care (Dogs & Cats)",
-    "dosageForm": "Injectable Solution (I.M.)",
-    "tagline": "Vitamin A, D3, E & H (Biotin) Injection Iodized (Vet)",
+    "dosageForm": "Injectable Solution (I.M. / I.V.)",
+    "tagline": "Vitamin A, D3, E & H (Biotin) Injection Vet. (I.M. / I.V.)",
     "composition": "Each ml contains: Vitamin A (as Palmitate) 250,000 IU, Vitamin D3 25,000 IU, Vitamin E (Alpha Tocopheryl Acetate) 100 IU, Vitamin H (Biotin) 12.5 mcg, Potassium Iodide in sterile oily vehicle.",
     "indications": "Vitamin deficiency, night blindness, retained placenta, poor conception, dry skin, horn and hoof lesions, nutritional muscular dystrophy.",
     "benefits": [
@@ -993,7 +1015,7 @@ const MOONVET_PRODUCTS = [
       "Improves spermatogenesis in breeding bulls and ovulation in dairy cows",
       "Maintains healthy skin, fleece and keratinized horn/hoof structure"
     ],
-    "dosage": "Cattle & Buffalo: 5 ml every fortnight | Calves, Sheep & Goat: 1-2 ml by Deep Intramuscular route.",
+    "dosage": "Cattle & Buffalo: 5 ml every fortnight | Calves, Sheep & Goat: 1-2 ml by I.M. or I.V. route as directed by the Veterinarian.",
     "presentation": "10 ml, 30 ml Vials",
     "animals": [
       "cattle",
@@ -1004,9 +1026,9 @@ const MOONVET_PRODUCTS = [
       "en": "Vitnatural.png",
       "mr": "Vitnatural M.png",
       "hi": "Vitnatural H.png",
-      "te": "Vitnatural tel.png",
+      "te": "vitnatural Tel.png",
       "gu": "Vitnatural G.png",
-      "ta": "Vitnatural Tam .png"
+      "ta": "Vitnatural Tam.png"
     },
     "categories": [
       "Pet Care (Dogs & Cats)",
@@ -1075,6 +1097,47 @@ const MOONVET_PRODUCTS = [
       "te": "Moon Batisa Tel.png"
     },
     "categories": []
+  },
+  {
+    "id": "relaxobloat",
+    "file": "Relaxobloat.png",
+    "name": "RELAXOBLOAT SUSPENSION",
+    "category": "Digestive & Liver Health",
+    "dosageForm": "Oral Suspension (100 ml)",
+    "tagline": "Anti-Bloat & Anti-Constipation Suspension for a Healthy & Comfortable Digestive System",
+    "composition": "Each 100 ml contains: Aloes vera 2.00 ml, Saunf (Fennel) 1.00 gm, Ajwain 1.00 gm, Harad 1.00 gm, Baheda 1.00 gm, Sonth 1.00 gm, Ginger Extract 1.00 gm.",
+    "indications": "Bloat (frothy & gaseous), tympany, colic, constipation, flatulence, ruminal gas accumulation, and digestive discomfort in cattle, buffalo, horses, camels, sheep, and goats.",
+    "benefits": [
+      "Relieves bloat and digestive discomfort quickly",
+      "Prevents tympany and relieves constipation",
+      "Supports healthy digestion and rumen comfort",
+      "Improves feed utilization and productivity — safe and natural formula"
+    ],
+    "dosage": "Large Animals (Cow, Buffalo, Camel): 50-100 ml | Small Animals (Goat, Sheep): 25-50 ml, or as directed by a Veterinarian. Shake well before use.",
+    "presentation": "100 ml Amber Glass Bottle",
+    "animals": [
+      "cattle",
+      "buffalo",
+      "sheep"
+    ],
+    "posters": {
+      "en": "Relaxobloat.png",
+      "gu": "Relaxobloat G.png",
+      "hi": "Relaxobloat H.png",
+      "mr": "Relaxobloat M.png",
+      "ta": "Relaxobloat Tam.png",
+      "te": "Relaxobloat Tel.png"
+    },
+    "categories": [
+      "Digestive & Liver Health"
+    ],
+    "packImages": [
+      {
+        "src": "assets/images/products/relaxobloat-100ml.jpg",
+        "label": "100 ml Bottle"
+      }
+    ],
+    "isNew": true
   },
   {
     "id": "moonboost",
