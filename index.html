@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Moonvet Lifesciences LLP | Leading Veterinary & Animal Healthcare Company - Ahmedabad, Gujarat</title>
-  <meta name="description" content="Moonvet Lifesciences LLP is a premier veterinary pharmaceutical and animal health company based in Ahmedabad, Gujarat. ISO 9001:2015 &amp; WHO-GMP compliant, featuring 44+ veterinary formulations and multilingual clinical posters.">
+  <meta name="description" content="Moonvet Lifesciences LLP is a premier veterinary pharmaceutical and animal health company based in Ahmedabad, Gujarat. ISO 9001:2015 &amp; WHO-GMP compliant, featuring 45+ veterinary formulations and multilingual clinical posters.">
   <meta name="keywords" content="Moonvet Lifesciences LLP, Veterinary Pharmaceuticals, Animal Feed Supplements, Veterinary Medicine Ahmedabad Gujarat, Livomoon, Vitdhara Gold, Injotrax, Bovikid, Cattle Feed, Pet Care">
   
   <!-- Open Graph -->
@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=20261226">
 </head>
 <body>
 
@@ -114,7 +114,7 @@
               </p>
               <div class="hero-slide-actions">
                 <a href="#products" class="btn btn-primary" style="background:#fde047; color:#0f172a; font-weight:800; padding:0.85rem 1.6rem;">
-                  <i class="fas fa-prescription-bottle-alt"></i> Explore 44+ Products
+                  <i class="fas fa-prescription-bottle-alt"></i> Explore 45+ Products
                 </a>
                 <a href="#manufacturing" class="btn btn-outline" style="border-color:white; color:white; padding:0.85rem 1.4rem;">
                   <i class="fas fa-industry"></i> Third Party Manufacturing
@@ -362,7 +362,7 @@
     <div class="container">
       <div class="section-header">
         <span class="section-tag">Complete Product Portfolio</span>
-        <h2 class="section-title">Explore Our 44+ Veterinary Formulations</h2>
+        <h2 class="section-title">Explore Our 45+ Veterinary Formulations</h2>
         <p class="section-desc">
           Browse by category, animal species, or clinical indication. Click any product to view its complete composition, clinical profile, real pack photos, and multilingual posters.
         </p>
@@ -372,31 +372,42 @@
       <div class="new-packs-showcase" id="new-packs">
         <div class="new-packs-header">
           <div>
-            <span class="new-packs-pill"><i class="fas fa-star"></i> Latest Launches &amp; Pack Photos</span>
+            <span class="new-packs-pill"><i class="fas fa-star"></i> Latest Launches &amp; Updated Pack Photos</span>
             <h3>Featured Veterinary Packs</h3>
-            <p>Click any product pack to inspect its full composition, dosage, real packaging, and regional posters.</p>
+            <p>Click any product pack to inspect its full composition, dosage, withdrawal period, real packaging, and regional posters.</p>
           </div>
           <span style="font-size:0.82rem; font-weight:700; color:var(--primary-dark);">
-            <i class="fas fa-camera"></i> 9 Updated Product Photos
+            <i class="fas fa-camera"></i> 11 Featured Pack Photos
           </span>
         </div>
 
         <div class="new-packs-grid">
+          <button type="button" class="pack-showcase-card" onclick="openProductModal('relaxobloat', 'en', 'assets/images/products/relaxobloat-100ml.jpg')">
+            <div class="pack-showcase-img-wrap">
+              <span class="pack-tag-new">NEW</span>
+              <img src="assets/images/products/relaxobloat-100ml.jpg?v=20261226" alt="Relaxobloat Anti-Bloat Suspension 100 ml" loading="lazy">
+            </div>
+            <div class="pack-showcase-info">
+              <h4>Relaxobloat Susp.</h4>
+              <span>100 ml &bull; Anti-Bloat</span>
+            </div>
+          </button>
+
           <button type="button" class="pack-showcase-card" onclick="openProductModal('meloximoon-plus', 'en', 'assets/images/products/meloximoon-plus-100ml.jpg')">
             <div class="pack-showcase-img-wrap">
               <span class="pack-tag-new">NEW</span>
-              <img src="assets/images/products/meloximoon-plus-100ml.jpg" alt="Meloximoon-Plus Injection 100 ml" loading="lazy">
+              <img src="assets/images/products/meloximoon-plus-100ml.jpg?v=20261226" alt="Meloximoon-Plus Injection 100 ml" loading="lazy">
             </div>
             <div class="pack-showcase-info">
               <h4>Meloximoon-Plus Inj.</h4>
-              <span>100 ml &bull; I.M. Use</span>
+              <span>100 ml &bull; 8mg + 150mg</span>
             </div>
           </button>
 
           <button type="button" class="pack-showcase-card" onclick="openProductModal('livcobex', 'en', 'assets/images/products/livcobex-100ml.jpg')">
             <div class="pack-showcase-img-wrap">
               <span class="pack-tag-new">NEW</span>
-              <img src="assets/images/products/livcobex-100ml.jpg" alt="Livcobex Injection 100 ml" loading="lazy">
+              <img src="assets/images/products/livcobex-100ml.jpg?v=20261226" alt="Livcobex Injection 100 ml" loading="lazy">
             </div>
             <div class="pack-showcase-info">
               <h4>Livcobex Injection</h4>
@@ -404,9 +415,30 @@
             </div>
           </button>
 
+          <button type="button" class="pack-showcase-card" onclick="openProductModal('injotrax-s', 'en', 'assets/images/products/injotrax-s-4.5g.jpg')">
+            <div class="pack-showcase-img-wrap">
+              <span class="pack-tag-new">NEW PACK</span>
+              <img src="assets/images/products/injotrax-s-4.5g.jpg?v=20261226" alt="Injotrax-S Injection 4.5 g with Sterile Water" loading="lazy">
+            </div>
+            <div class="pack-showcase-info">
+              <h4>Injotrax-S Injection</h4>
+              <span>4.5 g &bull; IM / IV + 28 ml</span>
+            </div>
+          </button>
+
+          <button type="button" class="pack-showcase-card" onclick="openProductModal('moonvet-ut', 'en', 'assets/images/products/moonvet-ut-1l.jpg')">
+            <div class="pack-showcase-img-wrap">
+              <img src="assets/images/products/moonvet-ut-1l.jpg?v=20261226" alt="Moonvet-UT Liquid 1 Ltr & 500 ml" loading="lazy">
+            </div>
+            <div class="pack-showcase-info">
+              <h4>Moonvet-UT Liquid</h4>
+              <span>500 ml &amp; 1 Ltr Bottles</span>
+            </div>
+          </button>
+
           <button type="button" class="pack-showcase-card" onclick="openProductModal('butamoon', 'en', 'assets/images/products/butamoon-100ml.jpg')">
             <div class="pack-showcase-img-wrap">
-              <img src="assets/images/products/butamoon-100ml.jpg" alt="Butamoon Injection 100 ml" loading="lazy">
+              <img src="assets/images/products/butamoon-100ml.jpg?v=20261226" alt="Butamoon Injection 100 ml" loading="lazy">
             </div>
             <div class="pack-showcase-info">
               <h4>Butamoon Injection</h4>
@@ -414,19 +446,9 @@
             </div>
           </button>
 
-          <button type="button" class="pack-showcase-card" onclick="openProductModal('vitnatural', 'en', 'assets/images/products/vitnatural-10ml.jpg')">
-            <div class="pack-showcase-img-wrap">
-              <img src="assets/images/products/vitnatural-10ml.jpg" alt="Vitnatural Injection 10 ml" loading="lazy">
-            </div>
-            <div class="pack-showcase-info">
-              <h4>Vitnatural Injection</h4>
-              <span>10 ml &bull; Vit A, D3, E &amp; H</span>
-            </div>
-          </button>
-
           <button type="button" class="pack-showcase-card" onclick="openProductModal('vitdhara-gold-liq-1', 'en', 'assets/images/products/vitdhara-gold-liquid-20l.jpg')">
             <div class="pack-showcase-img-wrap">
-              <img src="assets/images/products/vitdhara-gold-liquid-20l.jpg" alt="Vitdhara Gold Liquid 20 Litre Can" loading="lazy">
+              <img src="assets/images/products/vitdhara-gold-liquid-20l.jpg?v=20261226" alt="Vitdhara Gold Liquid 20 Litre Can" loading="lazy">
             </div>
             <div class="pack-showcase-info">
               <h4>Vitdhara Gold Liquid</h4>
@@ -434,9 +456,19 @@
             </div>
           </button>
 
+          <button type="button" class="pack-showcase-card" onclick="openProductModal('vitnatural', 'en', 'assets/images/products/vitnatural-10ml.jpg')">
+            <div class="pack-showcase-img-wrap">
+              <img src="assets/images/products/vitnatural-10ml.jpg?v=20261226" alt="Vitnatural Injection 10 ml" loading="lazy">
+            </div>
+            <div class="pack-showcase-info">
+              <h4>Vitnatural Injection</h4>
+              <span>10 ml &bull; I.M. / I.V. Use</span>
+            </div>
+          </button>
+
           <button type="button" class="pack-showcase-card" onclick="openProductModal('livomoon-vet', 'en', 'assets/images/products/livomoon-vet-bottles.jpg')">
             <div class="pack-showcase-img-wrap">
-              <img src="assets/images/products/livomoon-vet-bottles.jpg" alt="Livomoon-Vet 500 ml & 1 Ltr Bottles" loading="lazy">
+              <img src="assets/images/products/livomoon-vet-bottles.jpg?v=20261226" alt="Livomoon-Vet 500 ml & 1 Ltr Bottles" loading="lazy">
             </div>
             <div class="pack-showcase-info">
               <h4>Livomoon-Vet</h4>
@@ -444,19 +476,9 @@
             </div>
           </button>
 
-          <button type="button" class="pack-showcase-card" onclick="openProductModal('moonvet-ut', 'en', 'assets/images/products/moonvet-ut-1l.jpg')">
-            <div class="pack-showcase-img-wrap">
-              <img src="assets/images/products/moonvet-ut-1l.jpg" alt="Moonvet-UT Liquid 1 Ltr" loading="lazy">
-            </div>
-            <div class="pack-showcase-info">
-              <h4>Moonvet-UT Liquid</h4>
-              <span>1 Ltr Uterine Tonic</span>
-            </div>
-          </button>
-
           <button type="button" class="pack-showcase-card" onclick="openProductModal('inobest', 'en', 'assets/images/products/inobest-gel-brown.jpg')">
             <div class="pack-showcase-img-wrap">
-              <img src="assets/images/products/inobest-gel-brown.jpg" alt="Inobest Gel 300 ml Amber Bottle" loading="lazy">
+              <img src="assets/images/products/inobest-gel-brown.jpg?v=20261226" alt="Inobest Gel 300 ml Amber Bottle" loading="lazy">
             </div>
             <div class="pack-showcase-info">
               <h4>Inobest Gel (Amber)</h4>
@@ -466,7 +488,7 @@
 
           <button type="button" class="pack-showcase-card" onclick="openProductModal('inobest', 'en', 'assets/images/products/inobest-gel-white.jpg')">
             <div class="pack-showcase-img-wrap">
-              <img src="assets/images/products/inobest-gel-white.jpg" alt="Inobest Gel 300 ml White Bottle" loading="lazy">
+              <img src="assets/images/products/inobest-gel-white.jpg?v=20261226" alt="Inobest Gel 300 ml White Bottle" loading="lazy">
             </div>
             <div class="pack-showcase-info">
               <h4>Inobest Gel (White)</h4>
@@ -513,7 +535,7 @@
 
       <!-- Catalog Stats Bar -->
       <div class="catalog-stats-bar">
-        <div>Showing <strong id="visible-count">44</strong> of <strong id="total-count">44</strong> Veterinary Products</div>
+        <div>Showing <strong id="visible-count">45</strong> of <strong id="total-count">45</strong> Veterinary Products</div>
         <div style="font-size:0.85rem;"><i class="fas fa-info-circle" style="color:var(--primary);"></i> Click any card to switch poster languages</div>
       </div>
 
@@ -1325,8 +1347,8 @@
   </div>
 
   <!-- Scripts -->
-  <script src="js/products-data.js"></script>
-  <script src="js/translations.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/products-data.js?v=20261226"></script>
+  <script src="js/translations.js?v=20261226"></script>
+  <script src="js/app.js?v=20261226"></script>
 </body>
 </html>
