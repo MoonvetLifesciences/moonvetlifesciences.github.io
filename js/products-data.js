@@ -37,6 +37,12 @@ const MOONVET_PRODUCTS = [
     },
     "categories": [
       "Digestive & Liver Health"
+    ],
+    "packImages": [
+      {
+        "src": "assets/images/products/livomoon-vet-bottles.jpg",
+        "label": "500 ml & 1 Ltr"
+      }
     ]
   },
   {
@@ -104,6 +110,12 @@ const MOONVET_PRODUCTS = [
       "Calcium & Milk Enhancers",
       "Reproduction & Udder Health",
       "Vitamins & Feed Supplements"
+    ],
+    "packImages": [
+      {
+        "src": "assets/images/products/vitdhara-gold-liquid-20l.jpg",
+        "label": "20 Ltr Can"
+      }
     ]
   },
   {
@@ -383,6 +395,44 @@ const MOONVET_PRODUCTS = [
     ]
   },
   {
+    "id": "meloximoon-plus",
+    "file": "assets/images/products/meloximoon-plus-100ml.jpg",
+    "name": "MELOXIMOON-PLUS INJECTION",
+    "category": "Pain, Fever & Inflammation",
+    "dosageForm": "Injectable Solution (I.M.)",
+    "tagline": "Meloxicam & Paracetamol Injection (Vet.) - Advanced Pain, Fever & Inflammation Relief",
+    "composition": "Each ml contains: Meloxicam I.P. & Paracetamol I.P. in sterile injectable aqueous vehicle (as labeled on 100 ml pack). For I.M. Use Only.",
+    "indications": "High fever, severe musculoskeletal pain, arthritis, inflammatory swelling, mastitis discomfort, respiratory infection fever, colic, and post-operative pain management.",
+    "benefits": [
+      "Dual-action analgesic and antipyretic formula (Meloxicam + Paracetamol)",
+      "Fast relief from high fever, acute pain, and inflammatory swelling",
+      "Suitable for cattle, buffalo, horses, goats, sheep, pigs, camels, dogs, and poultry",
+      "Helps restore normal movement, appetite, and comfort in affected animals"
+    ],
+    "dosage": "For I.M. Use Only. Administer strictly as directed by the Registered Veterinary Practitioner based on species and body weight.",
+    "presentation": "100 ml Amber Glass Vial",
+    "animals": [
+      "cattle",
+      "buffalo",
+      "sheep",
+      "poultry",
+      "dogs"
+    ],
+    "posters": {
+      "en": "assets/images/products/meloximoon-plus-100ml.jpg"
+    },
+    "categories": [
+      "Pain, Fever & Inflammation"
+    ],
+    "packImages": [
+      {
+        "src": "assets/images/products/meloximoon-plus-100ml.jpg",
+        "label": "100 ml Vial"
+      }
+    ],
+    "isNew": true
+  },
+  {
     "id": "loxypara",
     "file": "Loxypara .png",
     "name": "LOXYPARA BOLUS",
@@ -637,7 +687,14 @@ const MOONVET_PRODUCTS = [
       "mr": "Moonvet UT M.png"
     },
     "categories": [
-      "Digestive & Liver Health"
+      "Digestive & Liver Health",
+      "Reproduction & Udder Health"
+    ],
+    "packImages": [
+      {
+        "src": "assets/images/products/moonvet-ut-1l.jpg",
+        "label": "1 Ltr Bottle"
+      }
     ]
   },
   {
@@ -813,19 +870,19 @@ const MOONVET_PRODUCTS = [
     "id": "butamoon",
     "file": "Butamoon.png",
     "name": "BUTAMOON INJECTION",
-    "category": "Antibiotics & Anti-Infectives",
-    "dosageForm": "Injectable Solution (I.M.)",
-    "tagline": "Buparvaquone Injection 50 mg/ml for Theileriosis in Cattle",
-    "composition": "Each ml contains: Buparvaquone 50 mg, Sorbitan Monooleate, Benzyl Alcohol 50 mg in oily vehicle.",
-    "indications": "Theileriosis (East Coast Fever, Corridor disease, tropical theileriosis caused by Theileria annulata and T. parva) in dairy cattle and calves.",
+    "category": "Vitamins & Feed Supplements",
+    "dosageForm": "Injectable Solution (I.M. / I.V. / S.C.)",
+    "tagline": "Butaphosphan & Cyanocobalamin Injection Vet. - Metabolic Tonic & Energy Booster",
+    "composition": "Each ml contains: Butaphosphan I.P. 100 mg, Cyanocobalamin (Vitamin B12) I.P. 100 mcg. For I.M. / I.V. / S.C. Use Only.",
+    "indications": "Treatment of anaemia, liver disorders & dysfunction, loss of appetite, general debility & weakness, convalescence, poor growth & productivity, stress due to transport, disease, or feed change.",
     "benefits": [
-      "Gold-standard anti-protozoal molecule specifically targeting Theileria schizonts and piroplasms",
-      "Dramatic clinical recovery even in advanced cases with swollen lymph nodes, high fever and jaundice",
-      "Prevents mortality in high-yielding crossbred cows and exotic dairy breeds",
-      "Fast fever defervescence within 24 to 48 hours"
+      "Butaphosphan supports liver function, phosphorus metabolism, and cellular energy",
+      "Cyanocobalamin (Vitamin B12) promotes red blood cell formation and helps combat anaemia",
+      "Enhances appetite, feed conversion, growth, and weight gain",
+      "Restores strength and vitality in weak, convalescent, and stressed animals"
     ],
-    "dosage": "1 ml per 20 kg body weight (2.5 mg buparvaquone/kg) by Deep Intramuscular route into neck muscles. A second dose may be administered after 48-72 hours if needed.",
-    "presentation": "20 ml, 50 ml Amber Glass Vials",
+    "dosage": "For I.M. / I.V. / S.C. Use Only. Large Animals (Cattle, Buffalo, Horse): 10-15 ml | Small Animals (Calf, Goat, Sheep, Pig): 3-5 ml, or as directed by the Veterinarian.",
+    "presentation": "100 ml Amber Glass Vial (M.R.P. ₹ 450.00)",
     "animals": [
       "cattle",
       "buffalo",
@@ -839,7 +896,54 @@ const MOONVET_PRODUCTS = [
       "hi": "Butamoon H.png",
       "mr": "Butamoon M.png"
     },
-    "categories": []
+    "categories": [
+      "Vitamins & Feed Supplements",
+      "Digestive & Liver Health"
+    ],
+    "packImages": [
+      {
+        "src": "assets/images/products/butamoon-100ml.jpg",
+        "label": "100 ml Vial"
+      }
+    ]
+  },
+  {
+    "id": "livcobex",
+    "file": "assets/images/products/livcobex-100ml.jpg",
+    "name": "LIVCOBEX INJECTION",
+    "category": "Vitamins & Feed Supplements",
+    "dosageForm": "Injectable Solution (I.M.)",
+    "tagline": "Vitamin B-Complex with Liver Extract Injection I.P. (Vet.)",
+    "composition": "Vitamin B-Complex with Liver Extract Injection I.P. (Vet.) in sterile aqueous injectable base. For I.M. Use Only.",
+    "indications": "Vitamin B-complex deficiency, anaemia, general debility, anorexia, liver dysfunction, neuromuscular weakness, fatigue, and convalescence after illness or deworming.",
+    "benefits": [
+      "Combines essential B-complex vitamins with liver extract for rapid metabolic recovery",
+      "Supports red blood cell synthesis, appetite stimulation, and liver health",
+      "Restores vitality and productivity in cattle, buffalo, horses, sheep, goats, and dogs",
+      "Ideal supportive therapy alongside antibiotics and antiparasitic treatment"
+    ],
+    "dosage": "For I.M. Use Only. Administer as directed by the Registered Veterinary Practitioner based on species and body weight.",
+    "presentation": "100 ml Amber Glass Vial",
+    "animals": [
+      "cattle",
+      "buffalo",
+      "sheep",
+      "dogs"
+    ],
+    "posters": {
+      "en": "assets/images/products/livcobex-100ml.jpg"
+    },
+    "categories": [
+      "Vitamins & Feed Supplements",
+      "Digestive & Liver Health"
+    ],
+    "packImages": [
+      {
+        "src": "assets/images/products/livcobex-100ml.jpg",
+        "label": "100 ml Vial"
+      }
+    ],
+    "isNew": true
   },
   {
     "id": "chloromoon",
@@ -907,6 +1011,12 @@ const MOONVET_PRODUCTS = [
     "categories": [
       "Pet Care (Dogs & Cats)",
       "Vitamins & Feed Supplements"
+    ],
+    "packImages": [
+      {
+        "src": "assets/images/products/vitnatural-10ml.jpg",
+        "label": "10 ml Vial"
+      }
     ]
   },
   {
@@ -1166,20 +1276,20 @@ const MOONVET_PRODUCTS = [
   {
     "id": "inobest",
     "file": "Inobest .png",
-    "name": "INOBEST LIQUID",
+    "name": "INOBEST GEL",
     "category": "Calcium & Milk Enhancers",
-    "dosageForm": "Growth & Immunity Liquid Supplement",
-    "tagline": "Scientific Blend for Superior Growth, Strong Immunity & Feed Utilization",
-    "composition": "Fortified blend of Inositol, Yeast Extract, Choline, B-Complex Vitamins, Lysine, DL-Methionine, and organic trace elements.",
-    "indications": "Immune depression, poor feed utilization, slow growth rates in heifers and lambs, post-disease rehabilitation.",
+    "dosageForm": "Oral Nutritional Gel",
+    "tagline": "Calcium, Phosphorus, Vitamins & Essential Trace Minerals Enriched Palatable Gel",
+    "composition": "Each 300 gm contains: Calcium 45 gm, Phosphorus 2.25 gm, Manganese 2 gm, Cobalt Chloride 150 mg, Vitamin D3 30,000 I.U., Vitamin B12 375 mcg, Biotin 20 mg, L-Arginine 100 mcg.",
+    "indications": "Calcium & phosphorus deficiency, peri-parturient support, poor feed intake, weak bones and teeth, stress & fatigue, reproductive health support.",
     "benefits": [
-      "Inositol and choline safeguard cellular membranes and lipid transport",
-      "Maximizes feed conversion efficiency (FCR), turning feed into body mass and milk",
-      "Stimulates innate immunity against environmental viral and bacterial threats",
-      "Produces vibrant energetic livestock with superior body conformation"
+      "Supports growth, bone strength, teeth integrity, and overall development",
+      "Improves feed intake, digestion, and nutrient utilization",
+      "Enhances milk production, milk quality, and reproductive performance",
+      "Boosts immunity, vitality, and recovery from stress and fatigue"
     ],
-    "dosage": "Cattle & Buffalo: 20-30 ml daily | Small ruminants: 10 ml daily | Poultry: 5-10 ml per 100 birds.",
-    "presentation": "500 ml, 1 Ltr, 5 Ltr Bottles",
+    "dosage": "Shake well before use. Give directly into the mouth or mix in feed. Large Animals (Cattle, Buffalo, Horse): 30-50 gm daily or as directed by the Veterinarian.",
+    "presentation": "300 gm / 300 ml Gel Bottle (Amber & White Packs)",
     "animals": [
       "cattle",
       "buffalo"
@@ -1193,7 +1303,18 @@ const MOONVET_PRODUCTS = [
       "te": "Inobest Tel.png"
     },
     "categories": [
-      "Calcium & Milk Enhancers"
+      "Calcium & Milk Enhancers",
+      "Vitamins & Feed Supplements"
+    ],
+    "packImages": [
+      {
+        "src": "assets/images/products/inobest-gel-brown.jpg",
+        "label": "300 ml (Amber)"
+      },
+      {
+        "src": "assets/images/products/inobest-gel-white.jpg",
+        "label": "300 ml (White)"
+      }
     ]
   },
   {

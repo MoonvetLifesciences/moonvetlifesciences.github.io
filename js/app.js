@@ -29,6 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let searchQuery = '';
   let activeProduct = null;
   let activeLang = 'en';
+  let activePackImg = null;
 
   // DOM Elements
   const productsContainer = document.getElementById('products-grid');
@@ -216,6 +217,7 @@ document.addEventListener('DOMContentLoaded', () => {
     productsContainer.innerHTML = filtered.map(prod => {
       const posterSrc = encodeURI(prod.file);
       const variantCount = Object.keys(prod.posters || {}).length;
+      const hasPackPhotos = Array.isArray(prod.packImages) && prod.packImages.length > 0;
       const animalTags = (prod.animals || []).map(a => `<span class="animal-tag">${ANIMAL_LABELS[a] || a}</span>`).join('');
       const waText = encodeURIComponent(`Hello Moonvet Lifesciences LLP, I am interested in knowing more about ${prod.name} (${prod.presentation}).`);
       const displayCat = (currentCategory !== 'all' && (prod.categories || []).includes(currentCategory))
@@ -224,11 +226,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
       return `
         <div class="product-card" data-id="${prod.id}">
-          <div class="product-card-media" onclick="openProductModal('${prod.id}')">
+          <div class="product-card-media${prod.isNew ? ' is-pack-media' : ''}" onclick="openProductModal('${prod.id}')">
             <div class="product-badges">
+              ${prod.isNew ? `<span class="badge-new"><i class="fas fa-star"></i> NEW</span>` : ''}
               <span class="badge-cat">${displayCat}</span>
               <span class="badge-form">${prod.dosageForm}</span>
             </div>
+            ${hasPackPhotos ? `
+              <div class="pack-photo-available-badge" title="${prod.packImages.length > 1 ? prod.packImages.length + ' real product pack photos available' : 'Real product pack photo available'}">
+                <i class="fas fa-camera"></i> Pack Photo${prod.packImages.length > 1 ? 's' : ''}
+              </div>
+            ` : ''}
             ${variantCount > 1 ? `
               <div class="languages-available-badge" title="Posters available in ${variantCount} regional languages">
                 <i class="fas fa-language"></i> ${variantCount} Languages
@@ -365,14 +373,15 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Open Product Modal
-  window.openProductModal = function(productId, preferredLang = 'en') {
+  window.openProductModal = function(productId, preferredLang = 'en', preferredPackSrc = null) {
     const prod = MOONVET_PRODUCTS.find(p => p.id === productId);
     if (!prod) return;
 
     activeProduct = prod;
     activeLang = (preferredLang && LANG_NAMES[preferredLang]) ? preferredLang : 'en';
+    activePackImg = preferredPackSrc || null;
 
-    // Render Language Poster Switcher & Image
+    // Render Language Poster Switcher, Pack Photo Strip & Image
     renderModalPosterAndLanguages();
 
     // Render Localized Side Content
@@ -385,30 +394,77 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
-  // Render Poster and Language Buttons
+  // Render Poster, Pack Photos & Language Buttons
   function renderModalPosterAndLanguages() {
     if (!activeProduct || !modalLangGrid || !modalPosterImg) return;
 
     const posters = activeProduct.posters || { en: activeProduct.file };
     const currentPosterFile = posters[activeLang] || posters['en'] || activeProduct.file;
+    const displaySrc = activePackImg || currentPosterFile;
+    const previewBox = modalPosterImg.closest('.poster-preview-box');
 
-    // Update Poster Image
-    modalPosterImg.src = encodeURI(currentPosterFile);
-    modalPosterImg.alt = `${activeProduct.name} Poster (${LANG_NAMES[activeLang] || activeLang})`;
+    // Update Main Image (Poster or Real Product Pack Photo)
+    modalPosterImg.src = encodeURI(displaySrc);
+    modalPosterImg.alt = activePackImg
+      ? `${activeProduct.name} Product Pack Photo`
+      : `${activeProduct.name} Poster (${LANG_NAMES[activeLang] || activeLang})`;
+    if (previewBox) {
+      previewBox.classList.toggle('pack-view-mode', Boolean(activePackImg));
+    }
 
     // Update Fullscreen & Download links
     if (modalViewFullscreen) {
-      modalViewFullscreen.href = encodeURI(currentPosterFile);
+      modalViewFullscreen.href = encodeURI(displaySrc);
     }
     if (modalDownloadPoster) {
-      modalDownloadPoster.href = encodeURI(currentPosterFile);
-      modalDownloadPoster.download = currentPosterFile;
+      modalDownloadPoster.href = encodeURI(displaySrc);
+      modalDownloadPoster.download = displaySrc.split('/').pop();
+    }
+
+    // Render Real Product Pack Photos Strip (if available)
+    const packStripBox = document.getElementById('modal-pack-photos-box');
+    const packStripGrid = document.getElementById('modal-pack-photos-grid');
+    if (packStripBox && packStripGrid) {
+      const packImgs = Array.isArray(activeProduct.packImages) ? activeProduct.packImages : [];
+      if (packImgs.length > 0) {
+        packStripBox.style.display = 'block';
+        const showPosterThumb = activeProduct.file && !packImgs.some(p => p.src === currentPosterFile);
+        const thumbs = [];
+        if (showPosterThumb) {
+          thumbs.push(`
+            <button type="button" class="pack-thumb-btn ${!activePackImg ? 'active' : ''}" data-pack-src="" title="View Clinical Poster">
+              <img src="${encodeURI(currentPosterFile)}" alt="Poster">
+              <span>Poster</span>
+            </button>
+          `);
+        }
+        packImgs.forEach(img => {
+          const isSelected = activePackImg === img.src || (!activePackImg && !showPosterThumb && img.src === currentPosterFile);
+          thumbs.push(`
+            <button type="button" class="pack-thumb-btn ${isSelected ? 'active' : ''}" data-pack-src="${img.src}" title="${escapeHtml(img.label)}">
+              <img src="${encodeURI(img.src)}" alt="${escapeHtml(img.label)}">
+              <span>${escapeHtml(img.label)}</span>
+            </button>
+          `);
+        });
+        packStripGrid.innerHTML = thumbs.join('');
+        packStripGrid.querySelectorAll('.pack-thumb-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const src = btn.getAttribute('data-pack-src');
+            activePackImg = src ? src : null;
+            renderModalPosterAndLanguages();
+          });
+        });
+      } else {
+        packStripBox.style.display = 'none';
+        packStripGrid.innerHTML = '';
+      }
     }
 
     // Supported Languages: show all available Indian languages so users can switch to any language
     const ALL_LANGS = ['en', 'gu', 'hi', 'mr', 'ta', 'te'];
     modalLangGrid.innerHTML = ALL_LANGS.map(code => {
-      const isActive = code === activeLang;
+      const isActive = !activePackImg && code === activeLang;
       const label = LANG_NAMES[code] || code.toUpperCase();
       return `
         <button class="btn-lang-tab ${isActive ? 'active' : ''}" data-lang="${code}">
@@ -421,6 +477,7 @@ document.addEventListener('DOMContentLoaded', () => {
     modalLangGrid.querySelectorAll('.btn-lang-tab').forEach(btn => {
       btn.addEventListener('click', () => {
         activeLang = btn.dataset.lang;
+        activePackImg = null;
         renderModalPosterAndLanguages();
         updateModalLocalizedContent(activeProduct, activeLang);
       });
@@ -433,6 +490,7 @@ document.addEventListener('DOMContentLoaded', () => {
       modalBackdrop.classList.remove('active');
       document.body.style.overflow = '';
       activeProduct = null;
+      activePackImg = null;
     }
   }
 
